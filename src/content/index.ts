@@ -60,6 +60,21 @@ export interface ContentData {
     title: string;
     subtitle: string;
     closeModal: string;
+    autoPlayOn: string;
+    autoPlayOff: string;
+    prevSlide: string;
+    nextSlide: string;
+    viewFullscreen: string;
+    beforeLabel: string;
+    afterLabel: string;
+    categories: {
+      completed: string;
+      kitchenBath: string;
+      rooms: string;
+      appliances: string;
+      beforeAfter: string;
+      all: string;
+    };
   };
   contactSection: {
     tag: string;
@@ -200,10 +215,25 @@ export const contentEn: ContentData = {
     ]
   },
   gallerySection: {
-    tag: 'Visual Showcase',
-    title: 'A Closer Look at Clean',
-    subtitle: 'High standard presentation and attention to detail across residential and commercial spaces.',
-    closeModal: 'Close full view'
+    tag: 'Our Completed Work',
+    title: 'Real Results Across Austin',
+    subtitle: 'Explore our portfolio of completed residential, commercial, Airbnb, and deep cleaning projects.',
+    closeModal: 'Close full view',
+    autoPlayOn: 'Auto-Play Active',
+    autoPlayOff: 'Auto-Play Paused',
+    prevSlide: 'Previous photo',
+    nextSlide: 'Next photo',
+    viewFullscreen: 'View full screen',
+    beforeLabel: 'Before',
+    afterLabel: 'After',
+    categories: {
+      completed: 'Completed Work',
+      kitchenBath: 'Kitchens & Bathrooms',
+      rooms: 'Living & Bedrooms',
+      appliances: 'Deep Clean Details',
+      beforeAfter: 'Before & After',
+      all: 'All Photos'
+    }
   },
   contactSection: {
     tag: 'Get In Touch',
@@ -366,10 +396,25 @@ export const contentEs: ContentData = {
     ]
   },
   gallerySection: {
-    tag: 'Muestra Visual',
-    title: 'Un vistazo a la limpieza',
-    subtitle: 'Ambientes ordenados y detalles cuidados en espacios residenciales y comerciales.',
-    closeModal: 'Cerrar vista completa'
+    tag: 'Trabajos Realizados',
+    title: 'Resultados Reales en Austin',
+    subtitle: 'Explore nuestra galería de trabajos realizados en hogares, oficinas, propiedades Airbnb y limpiezas profundas.',
+    closeModal: 'Cerrar vista completa',
+    autoPlayOn: 'Reproducción Automática',
+    autoPlayOff: 'En Pausa',
+    prevSlide: 'Foto anterior',
+    nextSlide: 'Siguiente foto',
+    viewFullscreen: 'Ver en pantalla completa',
+    beforeLabel: 'Antes',
+    afterLabel: 'Después',
+    categories: {
+      completed: 'Trabajos Realizados',
+      kitchenBath: 'Cocinas y Baños',
+      rooms: 'Habitaciones y Salas',
+      appliances: 'Detalles Profundos',
+      beforeAfter: 'Antes y Después',
+      all: 'Todas las Fotos'
+    }
   },
   contactSection: {
     tag: 'Contacto Directo',
