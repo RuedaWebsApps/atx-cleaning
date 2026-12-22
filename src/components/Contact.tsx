@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import type { ContentData } from '../content';
-import { Phone, Mail, MapPin, MessageCircle, ArrowUpRight, Check, Sparkles } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageCircle, ArrowUpRight, Check } from 'lucide-react';
 import { BUSINESS_INFO } from '../content/businessInfo';
 import './Contact.css';
 
@@ -41,10 +41,6 @@ export const Contact: React.FC<Props> = ({ content, selectedServicePreset = '' }
       <div className="container">
         {/* Section Header */}
         <div className="contact-header">
-          <span className="section-tag section-tag-gold">
-            <Sparkles size={14} />
-            {content.contactSection.tag}
-          </span>
           <h2 className="section-title">
             {content.contactSection.title}
           </h2>
@@ -115,10 +111,6 @@ export const Contact: React.FC<Props> = ({ content, selectedServicePreset = '' }
           {/* Right Column: Direct WhatsApp Interactive Hub */}
           <div className="contact-wa-hub-card">
             <div className="wa-hub-header">
-              <div className="wa-badge-live">
-                <span className="wa-pulse-dot" />
-                <span>ONLINE SUPPORT</span>
-              </div>
               <h3 className="wa-hub-title">
                 {content.contactSection.directWhatsAppTitle}
               </h3>

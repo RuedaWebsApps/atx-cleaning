@@ -1,6 +1,6 @@
 import React from 'react';
 import type { ContentData } from '../content';
-import { Sparkles, MapPin, Check, HeartHandshake } from 'lucide-react';
+import { Check, HeartHandshake } from 'lucide-react';
 import './About.css';
 
 interface Props {
@@ -23,20 +23,11 @@ export const About: React.FC<Props> = ({ content }) => {
               height="260"
               loading="lazy"
             />
-            <div className="about-location-tag">
-              <MapPin size={16} className="tag-map-icon" />
-              <span>{content.aboutSection.badgeAustin}</span>
-            </div>
           </div>
         </div>
 
         {/* Right Column: Editorial Copy strictly following confirmed facts */}
         <div className="about-text-side">
-          <span className="section-tag section-tag-purple">
-            <Sparkles size={14} />
-            {content.aboutSection.tag}
-          </span>
-
           <h2 className="section-title about-heading">
             {content.aboutSection.title}
           </h2>

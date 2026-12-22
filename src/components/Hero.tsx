@@ -1,6 +1,6 @@
 import React from 'react';
 import type { ContentData } from '../content';
-import { Phone, ArrowRight, Star, ShieldCheck, Sparkles } from 'lucide-react';
+import { Phone, ArrowRight, Star } from 'lucide-react';
 import { BUSINESS_INFO } from '../content/businessInfo';
 import './Hero.css';
 
@@ -19,9 +19,6 @@ export const Hero: React.FC<Props> = ({ content }) => {
         {/* Left Column: Copy & CTAs */}
         <div className="hero-content">
           <div className="hero-eyebrow-wrapper">
-            <span className="hero-sparkle-icon" aria-hidden="true">
-              <Sparkles size={16} />
-            </span>
             <span className="hero-eyebrow">{content.hero.eyebrow}</span>
           </div>
 
@@ -45,18 +42,6 @@ export const Hero: React.FC<Props> = ({ content }) => {
               <Phone size={18} className="gold-accent" />
               <span>{content.hero.secondaryCta}</span>
             </a>
-          </div>
-
-          {/* Micro badges & confirmed indicators */}
-          <div className="hero-micro-bar">
-            <div className="hero-pill">
-              <ShieldCheck size={16} className="pill-icon" />
-              <span>{content.hero.badgeText}</span>
-            </div>
-            <div className="hero-pill">
-              <Star size={15} className="pill-icon fill-gold" />
-              <span>Austin, TX</span>
-            </div>
           </div>
         </div>
 

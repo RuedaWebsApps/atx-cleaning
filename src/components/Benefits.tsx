@@ -1,6 +1,6 @@
 import React from 'react';
 import type { ContentData } from '../content';
-import { Shield, Sparkles, Building, PhoneCall } from 'lucide-react';
+import { Shield, CheckCircle2, Building, PhoneCall } from 'lucide-react';
 import './Benefits.css';
 
 interface Props {
@@ -11,7 +11,7 @@ export const Benefits: React.FC<Props> = ({ content }) => {
   const getBenefitIcon = (index: number) => {
     switch (index) {
       case 0:
-        return <Sparkles size={24} />;
+        return <CheckCircle2 size={24} />;
       case 1:
         return <Building size={24} />;
       case 2:
@@ -19,7 +19,7 @@ export const Benefits: React.FC<Props> = ({ content }) => {
       case 3:
         return <PhoneCall size={24} />;
       default:
-        return <Sparkles size={24} />;
+        return <CheckCircle2 size={24} />;
     }
   };
 
@@ -27,9 +27,6 @@ export const Benefits: React.FC<Props> = ({ content }) => {
     <section className="section section-warm benefits-section">
       <div className="container">
         <div className="benefits-header">
-          <span className="section-tag section-tag-purple">
-            {content.benefitsSection.tag}
-          </span>
           <h2 className="section-title">
             {content.benefitsSection.title}
           </h2>

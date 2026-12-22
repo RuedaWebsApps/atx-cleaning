@@ -1,6 +1,6 @@
 import React from 'react';
 import type { ContentData, ServiceItem } from '../content';
-import { Home, Building2, Hotel, Truck, ArrowUpRight, Star, CheckCircle } from 'lucide-react';
+import { Home, Building2, Hotel, Truck, ArrowUpRight, CheckCircle } from 'lucide-react';
 import './Services.css';
 
 interface Props {
@@ -24,17 +24,11 @@ export const Services: React.FC<Props> = ({ content, onSelectService }) => {
     }
   };
 
-  const isStarred = (id: string) => id === 'commercial' || id === 'airbnb';
-
   return (
     <section id="services" className="section section-warm services-section">
       <div className="container">
         {/* Section Header */}
         <div className="services-header-block">
-          <span className="section-tag section-tag-purple">
-            <Star size={14} className="fill-purple" />
-            {content.servicesSection.tag}
-          </span>
           <h2 className="section-title services-main-title">
             {content.servicesSection.title}
           </h2>
@@ -59,14 +53,6 @@ export const Services: React.FC<Props> = ({ content, onSelectService }) => {
                     height="400"
                   />
                 </picture>
-                <div className="service-badge-pill">
-                  {isStarred(service.id) ? (
-                    <Star size={14} className="badge-bullet star-bullet" />
-                  ) : (
-                    <CheckCircle size={14} className="badge-bullet check-bullet" />
-                  )}
-                  <span>{service.badge}</span>
-                </div>
               </div>
 
               <div className="service-info-wrap">

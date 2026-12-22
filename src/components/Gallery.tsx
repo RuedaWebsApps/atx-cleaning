@@ -6,16 +6,13 @@ import {
   type GalleryPhoto
 } from '../content/galleryData';
 import {
-  Sparkles,
   ChevronLeft,
   ChevronRight,
   Pause,
   Play,
   Maximize2,
   X,
-  ArrowRight,
-  CheckCircle2,
-  Layers
+  ArrowRight
 } from 'lucide-react';
 import './Gallery.css';
 
@@ -220,10 +217,6 @@ export const Gallery: React.FC<Props> = ({ content }) => {
       <div className="container">
         {/* Section Header */}
         <div className="gallery-header">
-          <span className="section-tag section-tag-gold">
-            <Sparkles size={14} />
-            {content.gallerySection.tag}
-          </span>
           <h2 className="section-title serif">
             {content.gallerySection.title}
           </h2>
@@ -345,28 +338,8 @@ export const Gallery: React.FC<Props> = ({ content }) => {
                     />
                   </picture>
 
-                  {/* Top Badges */}
-                  <div className="main-card-top-bar">
-                    <span
-                      className={`photo-status-pill ${
-                        currentPhoto.status === 'before'
-                          ? 'status-before'
-                          : 'status-completed'
-                      }`}
-                    >
-                      {currentPhoto.status === 'before' ? (
-                        <>
-                          <Layers size={13} />
-                          {content.gallerySection.beforeLabel}
-                        </>
-                      ) : (
-                        <>
-                          <CheckCircle2 size={13} />
-                          {isEs ? currentPhoto.tagEs : currentPhoto.tagEn}
-                        </>
-                      )}
-                    </span>
-
+                  {/* Top Expand Control */}
+                  <div className="main-card-top-bar" style={{ justifyContent: 'flex-end' }}>
                     <button
                       type="button"
                       className="main-card-expand-btn"
@@ -560,7 +533,6 @@ export const Gallery: React.FC<Props> = ({ content }) => {
                     />
                   </picture>
                   <span className="ba-badge badge-after">
-                    <Sparkles size={13} />
                     {content.gallerySection.afterLabel}
                   </span>
                 </div>
@@ -687,13 +659,6 @@ export const Gallery: React.FC<Props> = ({ content }) => {
 
             <div className="modal-caption-bar">
               <div>
-                <span className="modal-tag">
-                  {lightboxPhoto.status === 'before'
-                    ? content.gallerySection.beforeLabel
-                    : isEs
-                    ? lightboxPhoto.tagEs
-                    : lightboxPhoto.tagEn}
-                </span>
                 <p className="modal-caption-text">
                   {isEs ? lightboxPhoto.titleEs : lightboxPhoto.titleEn}
                 </p>

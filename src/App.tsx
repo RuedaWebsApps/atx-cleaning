@@ -6,6 +6,7 @@ import { Services } from './components/Services';
 import { About } from './components/About';
 import { Benefits } from './components/Benefits';
 import { Gallery } from './components/Gallery';
+import { Reviews } from './components/Reviews';
 import { Contact } from './components/Contact';
 import { CallToAction } from './components/CallToAction';
 import { Footer } from './components/Footer';
@@ -41,6 +42,7 @@ export function App() {
         <About content={content} />
         <Benefits content={content} />
         <Gallery content={content} />
+        <Reviews content={content} />
         <Contact content={content} selectedServicePreset={selectedService} />
         <CallToAction content={content} />
       </main>

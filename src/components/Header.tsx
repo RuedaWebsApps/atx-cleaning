@@ -49,6 +49,7 @@ export const Header: React.FC<Props> = ({ content, onLanguageChange }) => {
             <li><a href="#services" className="nav-link">{content.nav.services}</a></li>
             <li><a href="#about" className="nav-link">{content.nav.about}</a></li>
             <li><a href="#gallery" className="nav-link">{content.nav.gallery}</a></li>
+            <li><a href="#reviews" className="nav-link">{content.nav.reviews}</a></li>
             <li><a href="#contact" className="nav-link">{content.nav.contact}</a></li>
           </ul>
         </nav>
@@ -84,6 +85,7 @@ export const Header: React.FC<Props> = ({ content, onLanguageChange }) => {
               <li><a href="#services" onClick={closeMenu}>{content.nav.services}</a></li>
               <li><a href="#about" onClick={closeMenu}>{content.nav.about}</a></li>
               <li><a href="#gallery" onClick={closeMenu}>{content.nav.gallery}</a></li>
+              <li><a href="#reviews" onClick={closeMenu}>{content.nav.reviews}</a></li>
               <li><a href="#contact" onClick={closeMenu}>{content.nav.contact}</a></li>
             </ul>
             <div className="mobile-menu-footer">

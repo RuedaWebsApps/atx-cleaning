@@ -50,6 +50,7 @@ export const Footer: React.FC<Props> = ({ content, onLanguageChange }) => {
               <li><a href="#services">{content.nav.services}</a></li>
               <li><a href="#about">{content.nav.about}</a></li>
               <li><a href="#gallery">{content.nav.gallery}</a></li>
+              <li><a href="#reviews">{content.nav.reviews}</a></li>
               <li><a href="#contact">{content.nav.contact}</a></li>
             </ul>
           </div>

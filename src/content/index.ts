@@ -23,6 +23,7 @@ export interface ContentData {
     services: string;
     about: string;
     gallery: string;
+    reviews: string;
     contact: string;
     quoteBtn: string;
   };
@@ -103,6 +104,45 @@ export interface ContentData {
     primaryBtn: string;
     callBtn: string;
   };
+  reviewsSection: {
+    tag: string;
+    title: string;
+    subtitle: string;
+    formCardTitle: string;
+    formCardSubtitle: string;
+    ratingPrompt: string;
+    ratingLabels: Record<1 | 2 | 3 | 4 | 5, string>;
+    serviceLabel: string;
+    serviceOptions: string[];
+    highlightsLabel: string;
+    highlightChips: string[];
+    nameLabel: string;
+    namePlaceholder: string;
+    locationLabel: string;
+    locationPlaceholder: string;
+    commentLabel: string;
+    commentPlaceholder: string;
+    submitBtn: string;
+    submittingBtn: string;
+    successTitle: string;
+    successDesc: string;
+    newReviewBtn: string;
+    errorRequiredName: string;
+    errorRequiredComment: string;
+    errorSubmitFailed: string;
+    scorecardEyebrow: string;
+    scorecardBasedOnOne: string;
+    scorecardBasedOn: string;
+    scorecardReadyLabel: string;
+    recentTitle: string;
+    showMoreBtn: string;
+    emptyTitle: string;
+    emptyDesc: string;
+    promisePillars: {
+      title: string;
+      desc: string;
+    }[];
+  };
   footer: {
     tagline: string;
     servicesTitle: string;
@@ -124,6 +164,7 @@ export const contentEn: ContentData = {
     services: 'Services',
     about: 'About Us',
     gallery: 'Gallery',
+    reviews: 'Reviews',
     contact: 'Contact',
     quoteBtn: 'Chat on WhatsApp'
   },
@@ -284,6 +325,73 @@ export const contentEn: ContentData = {
     primaryBtn: 'Chat on WhatsApp',
     callBtn: 'Call Now'
   },
+  reviewsSection: {
+    tag: 'Client Satisfaction',
+    title: 'Rate Your Experience with ATX Star Cleaning',
+    subtitle: 'Your satisfaction drives everything we do. Share your 5-star rating and comments to help families, Airbnb hosts, and businesses across Austin.',
+    formCardTitle: 'Leave Your Rating & Comment',
+    formCardSubtitle: 'Tap the stars below to rate our cleaning service.',
+    ratingPrompt: 'Your overall satisfaction',
+    ratingLabels: {
+      1: '1 Star — Needs attention, please tell us how to make it right',
+      2: '2 Stars — Below expectations, share your feedback below',
+      3: '3 Stars — Good service, let us know how we can improve',
+      4: '4 Stars — Great cleaning experience!',
+      5: '5 Stars — Spotless, 5-star service!'
+    },
+    serviceLabel: 'Service received',
+    serviceOptions: [
+      'Residential Cleaning',
+      'Commercial Cleaning',
+      'Airbnb Cleaning',
+      'Move In / Move Out'
+    ],
+    highlightsLabel: 'What stood out most? (Optional)',
+    highlightChips: [
+      'Spotless Details',
+      'Punctual & Reliable',
+      'Friendly Team',
+      'Fresh & Welcoming',
+      'Clear Communication',
+      'Airbnb Guest-Ready'
+    ],
+    nameLabel: 'Your Name *',
+    namePlaceholder: 'E.g., Sarah M.',
+    locationLabel: 'Area or Neighborhood (Optional)',
+    locationPlaceholder: 'E.g., South Austin, Round Rock, Downtown',
+    commentLabel: 'Your Comment *',
+    commentPlaceholder: 'Tell us how your home, office, or Airbnb looked after our visit...',
+    submitBtn: 'Submit My Rating',
+    submittingBtn: 'Sending Rating...',
+    successTitle: 'Thank You for Rating ATX Star Cleaning!',
+    successDesc: 'Your rating and comment have been recorded. We truly appreciate your trust in our team.',
+    newReviewBtn: 'Send Another Review',
+    errorRequiredName: 'Please enter your name so we can record your rating.',
+    errorRequiredComment: 'Please write a short comment about your experience.',
+    errorSubmitFailed: 'Could not send your review right now. Please try again in a moment.',
+    scorecardEyebrow: 'CUSTOMER SATISFACTION',
+    scorecardBasedOnOne: 'verified client rating',
+    scorecardBasedOn: 'verified client ratings',
+    scorecardReadyLabel: '5-Star Quality Commitment · Austin, TX',
+    recentTitle: 'Client Ratings & Comments',
+    showMoreBtn: 'View More Reviews',
+    emptyTitle: 'Be the First to Share Your 5-Star Rating',
+    emptyDesc: 'Did we recently clean your home, office, or Airbnb in Austin? Use the star rating form on the left to post your comment.',
+    promisePillars: [
+      {
+        title: 'Meticulous Detail',
+        desc: 'Kitchens, bathrooms, baseboards, and living areas left spotless.'
+      },
+      {
+        title: 'Reliable Turnovers',
+        desc: 'On-time service for busy households, offices, and Airbnb hosts.'
+      },
+      {
+        title: 'Direct Care',
+        desc: 'Clear communication and pride in every property we touch.'
+      }
+    ]
+  },
   footer: {
     tagline: 'Professional cleaning services in Austin, Texas.',
     servicesTitle: 'Our Services',
@@ -305,6 +413,7 @@ export const contentEs: ContentData = {
     services: 'Servicios',
     about: 'Nosotros',
     gallery: 'Galería',
+    reviews: 'Calificaciones',
     contact: 'Contacto',
     quoteBtn: 'Chatear por WhatsApp'
   },
@@ -464,6 +573,73 @@ export const contentEs: ContentData = {
     description: 'Contacte a ATX STAR CLEANING para conversar sobre el servicio de limpieza que necesita.',
     primaryBtn: 'Chatear por WhatsApp',
     callBtn: 'Llamar ahora'
+  },
+  reviewsSection: {
+    tag: 'Satisfacción del Cliente',
+    title: 'Califique su Experiencia con ATX Star Cleaning',
+    subtitle: 'Su satisfacción es nuestra mejor carta de presentación. Déjenos sus 5 estrellas y comentario sobre nuestro servicio de limpieza en Austin.',
+    formCardTitle: 'Deje su Calificación y Comentario',
+    formCardSubtitle: 'Toque las estrellas para calificar cómo quedó su espacio.',
+    ratingPrompt: 'Su nivel de satisfacción',
+    ratingLabels: {
+      1: '1 Estrella — Necesita atención, cuéntenos cómo solucionarlo',
+      2: '2 Estrellas — Por debajo de lo esperado, comparta sus comentarios',
+      3: '3 Estrellas — Buen servicio, díganos qué podemos mejorar',
+      4: '4 Estrellas — ¡Muy buen servicio de limpieza!',
+      5: '5 Estrellas — ¡Impecable, experiencia 5 estrellas!'
+    },
+    serviceLabel: 'Servicio recibido',
+    serviceOptions: [
+      'Limpieza Residencial',
+      'Limpieza Comercial',
+      'Limpieza Airbnb',
+      'Mudanza (Move In / Out)'
+    ],
+    highlightsLabel: '¿Qué fue lo que más le gustó? (Opcional)',
+    highlightChips: [
+      'Detalles Impecables',
+      'Puntualidad y Confianza',
+      'Equipo Amable',
+      'Aroma y Frescura',
+      'Excelente Comunicación',
+      'Listo para Huéspedes'
+    ],
+    nameLabel: 'Su Nombre *',
+    namePlaceholder: 'Ej: María G.',
+    locationLabel: 'Zona o Vecindario (Opcional)',
+    locationPlaceholder: 'Ej: Austin, Round Rock, Pflugerville',
+    commentLabel: 'Su Comentario *',
+    commentPlaceholder: 'Cuéntenos cómo quedó su hogar, oficina o propiedad Airbnb después de nuestra visita...',
+    submitBtn: 'Enviar mi Calificación',
+    submittingBtn: 'Enviando Calificación...',
+    successTitle: '¡Gracias por Calificar a ATX Star Cleaning!',
+    successDesc: 'Su calificación y comentario han sido registrados con éxito. Agradecemos enormemente su confianza.',
+    newReviewBtn: 'Enviar otra calificación',
+    errorRequiredName: 'Por favor escriba su nombre para registrar la calificación.',
+    errorRequiredComment: 'Por favor escriba un breve comentario sobre su experiencia.',
+    errorSubmitFailed: 'No pudimos enviar su calificación en este momento. Intente nuevamente.',
+    scorecardEyebrow: 'SATISFACCIÓN DE CLIENTES',
+    scorecardBasedOnOne: 'calificación registrada',
+    scorecardBasedOn: 'calificaciones registradas',
+    scorecardReadyLabel: 'Compromiso de Calidad 5 Estrellas · Austin, TX',
+    recentTitle: 'Calificaciones y Comentarios',
+    showMoreBtn: 'Ver más comentarios',
+    emptyTitle: 'Sea el Primero en Dejar sus 5 Estrellas',
+    emptyDesc: '¿Limpiamos recientemente su casa, oficina o Airbnb en Austin? Use las estrellas a la izquierda para compartir su opinión.',
+    promisePillars: [
+      {
+        title: 'Detalle Impecable',
+        desc: 'Cocinas, baños, acabados y áreas sociales relucientes.'
+      },
+      {
+        title: 'Puntualidad Total',
+        desc: 'Cumplimiento confiable para hogares, oficinas y rotación de Airbnb.'
+      },
+      {
+        title: 'Trato Directo',
+        desc: 'Comunicación clara y dedicación en cada propiedad que atendemos.'
+      }
+    ]
   },
   footer: {
     tagline: 'Servicios profesionales de limpieza en Austin, Texas.',

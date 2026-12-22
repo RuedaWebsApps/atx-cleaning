@@ -65,14 +65,15 @@
 .desktop-nav .nav-list {
   display: flex;
   list-style: none;
-  gap: 28px;
+  gap: 22px;
 }
 
 .nav-link {
   color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 500;
+  white-space: nowrap;
   transition: all 0.2s ease;
   position: relative;
   padding: 4px 0;
@@ -104,8 +105,9 @@
 }
 
 .header-cta-btn {
-  padding: 10px 22px;
-  font-size: 0.88rem;
+  padding: 10px 20px;
+  font-size: 0.86rem;
+  white-space: nowrap;
 }
 
 .mobile-menu-toggle {
@@ -171,7 +173,16 @@
   width: 100%;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1140px) {
+  .desktop-nav .nav-list {
+    gap: 15px;
+  }
+  .nav-link {
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 1040px) {
   .desktop-nav, .header-cta-btn {
     display: none;
   }
